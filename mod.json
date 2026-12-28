@@ -1,0 +1,12 @@
+{
+  "geode": "6.10.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "version": "v0.2.0",
+  "id": "gb.gb_installers",
+  "name": "GB Installers",
+  "developer": "GB",
+  "description": "Auto-decorator toolkit with 50 decoration styles and the GB Installers custom mod list."
+}
