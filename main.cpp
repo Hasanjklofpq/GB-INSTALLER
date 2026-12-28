@@ -247,7 +247,7 @@ class $modify(GBEditorUI, EditorUI) {
         CCObject* obj;
         CCARRAY_FOREACH(selected, obj) {
             auto gameObj = static_cast<GameObject*>(obj);
-            if (!gameObj) continue;
+            
 
             auto basePos = gameObj->getPosition();
             CCPoint targetPos = { basePos.x + st.offsetX, basePos.y + st.offsetY };
